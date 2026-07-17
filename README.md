@@ -1,4 +1,4 @@
 # petition
 This is site for Petition Rights.
 <br>
-Author - Shardha Kapra
+Author - Shardha (hello)
