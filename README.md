@@ -1,3 +1,3 @@
 # petition
 This is site for petition rights.
-Auuthor - Shardha Kapra
+Author - Shardha Kapra
